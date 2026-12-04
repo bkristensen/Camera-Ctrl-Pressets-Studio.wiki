@@ -1,4 +1,4 @@
-Controlla una telecamera compatibile da Windows. Regola la direzione e lo zoom, salva l’inquadratura e richiamala con un clic. Usa Zoom o la tua app video abituale per mostrare l’immagine.
+Camera Control Studio semplifica il cambio di inquadratura durante una riunione video. Ruota e inclina la telecamera, poi regola lo zoom per inquadrare chi parla, il palco o il tavolo del caffè. Salva l’inquadratura in anticipo e richiamala con un clic quando la conversazione si sposta.
 
 **[Scarica da Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Per iniziare](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Italiano-Per-iniziare) · [Domande frequenti](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Italiano-Domande-frequenti) · [Scegli la lingua](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
@@ -6,8 +6,20 @@ Controlla una telecamera compatibile da Windows. Regola la direzione e lo zoom, 
 
 ## Quando la conversazione si è spostata al tavolo del caffè
 
-Seguivo una riunione su Zoom quando è iniziata una conversazione al tavolo del caffè. La telecamera puntava ancora altrove. La nostra è montata sottosopra ed era facile spostarla nella direzione sbagliata. Anche trovare un’inquadratura con meno spazio vuoto richiedeva tempo.
+Ho avuto l’idea mentre seguivo una riunione su Zoom Workplace. La conversazione era già iniziata al tavolo del caffè, ma la telecamera puntava ancora verso il leggio.
 
-Ho creato Camera Control Studio per rendere facile il cambio di inquadratura e permettere a chi partecipa su Zoom di seguire la conversazione. Se ti è già capitato, puoi provare il programma gratuitamente.
+La nostra webcam (Logitech Brio) era montata sottosopra, quindi era facile ruotarla nella direzione sbagliata. Ci voleva anche tempo per inquadrare chi parlava senza lasciare troppo spazio vuoto.
+
+Ho creato il programma con due obiettivi.
+
+- I partecipanti dovevano poter seguire la conversazione e concentrarsi sul contenuto della riunione.
+- Chi gestiva la telecamera doveva riuscire a trovare più in fretta l’inquadratura giusta.
+
+
+Usa la tua app di videoconferenza preferita con una normale webcam USB e Camera Control Studio per offrire ai partecipanti un’esperienza video professionale. Salva le inquadrature per passare facilmente dall’una all’altra durante la riunione. Adatta le impostazioni alla tua postazione.
+
+Il programma è pensato per le normali riunioni video con una webcam. La webcam e il relativo driver per Windows determinano se il programma funziona con la tua postazione e quali comandi puoi usare.
+
+Se ti è già capitato, puoi provare il programma gratuitamente. Mi farebbe piacere sapere come funziona per te.
 
 — Brian Kristensen

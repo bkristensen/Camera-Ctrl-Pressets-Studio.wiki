@@ -1,4 +1,4 @@
-Controle uma câmara compatível no Windows. Ajuste a direção e o zoom, guarde o enquadramento e volte a ele com um clique. Use o Zoom ou a sua aplicação de vídeo habitual para mostrar a imagem.
+O Camera Control Studio facilita a mudança de enquadramento durante uma reunião por vídeo. Rode e incline a câmara e ajuste o zoom até enquadrar quem está a falar, o palco ou a mesa do café. Guarde o enquadramento com antecedência e volte a ele com um clique quando a conversa mudar de lugar.
 
 **[Obter na Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Primeiros passos](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Portugu%C3%AAs-Primeiros-passos) · [Perguntas frequentes](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Portugu%C3%AAs-Perguntas-frequentes) · [Escolher idioma](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
@@ -6,8 +6,20 @@ Controle uma câmara compatível no Windows. Ajuste a direção e o zoom, guarde
 
 ## Quando a conversa passou para a mesa do café
 
-Eu assistia a uma reunião no Zoom quando começou uma conversa na mesa do café. A câmara continuava apontada para outro lado. A nossa está montada de cabeça para baixo, por isso era fácil movê-la na direção errada. Encontrar um enquadramento com menos espaço vazio também levava tempo.
+A ideia surgiu enquanto acompanhava uma reunião no Zoom Workplace. A conversa já tinha começado na mesa do café, mas a câmara ainda apontava para a tribuna.
 
-Criei o Camera Control Studio para facilitar a mudança de enquadramento e ajudar quem está no Zoom a acompanhar a conversa. Se isto lhe é familiar, pode experimentar o programa gratuitamente.
+A nossa webcam (Logitech Brio) estava montada de cabeça para baixo, por isso era fácil rodá-la na direção errada. Também levava tempo a enquadrar as pessoas que estavam a falar sem deixar demasiado espaço vazio.
+
+Criei o programa com dois objetivos.
+
+- Os participantes deviam poder acompanhar a conversa e concentrar-se no conteúdo da reunião.
+- Quem controlava a câmara devia conseguir encontrar o enquadramento certo mais depressa.
+
+
+Use a sua aplicação de videoconferência preferida com uma webcam USB comum e o Camera Control Studio para oferecer aos participantes uma experiência de vídeo profissional. Guarde os seus enquadramentos para alternar entre eles facilmente durante a reunião. Ajuste as definições ao seu equipamento.
+
+O programa foi concebido para reuniões por vídeo com webcams comuns. A sua câmara e o respetivo controlador do Windows determinam se o programa funciona com o seu equipamento e que controlos pode utilizar.
+
+Se reconhece esta situação, pode experimentar o programa gratuitamente. Gostava muito de saber como funciona consigo.
 
 — Brian Kristensen
