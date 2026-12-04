@@ -23,8 +23,6 @@ Save a camera shot and bring it back with one click during a meeting, recording 
 | [Polski](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Polski) | [Pierwsze kroki](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Polski-Pierwsze-kroki) | [Najczęstsze pytania](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Polski-Najcz%C4%99stsze-pytania) |
 | [Português](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Portugu%C3%AAs) | [Primeiros passos](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Portugu%C3%AAs-Primeiros-passos) | [Perguntas frequentes](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Portugu%C3%AAs-Perguntas-frequentes) |
 
-![Camera Control Studio with the direction wheel, zoom slider and saved shots](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
-
 ## Why I built it
 
 I was watching on Zoom when a conversation started at the café table. The camera was still pointed somewhere else. Ours hangs upside down, so it was easy to pan the wrong way. Finding a shot with less empty space took time, too.
@@ -32,3 +30,5 @@ I was watching on Zoom when a conversation started at the café table. The camer
 I built Camera Control Studio to make it easier for the person behind the camera to change shots, so people joining on Zoom could follow the conversation. If that sounds familiar, you’re welcome to try it for free.
 
 — Brian Kristensen
+
+![Camera Control Studio with the direction wheel, zoom slider and saved shots](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
