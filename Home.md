@@ -1,3 +1,5 @@
+![Camera Control Studio showing the camera button used as a joystick and saved shots framing a Zoom meeting](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/app-zoom-banner.png)
+
 # Camera Control Studio
 
 Save a camera shot and bring it back with one click during a meeting, recording or live stream.
