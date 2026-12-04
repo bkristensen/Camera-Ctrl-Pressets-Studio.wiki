@@ -1,1 +1,1 @@
-Footer here
+[Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv) · [Project · Projekt](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio) · [Discussions · Idéer](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/discussions) · [MIT license · MIT-licens](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/LICENSE) · [Privacy · Privatliv](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/PRIVACY.md)
