@@ -2,7 +2,7 @@ Camera Control Studio makes it easy to switch camera shots during a video meetin
 
 **[Get it from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Get started](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/English-Get-started) · [Frequently asked questions](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/English-Frequently-asked-questions) · [Choose a language](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
-![Main window with camera controls on the left and saved shots on the right](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
+![Main window with camera controls on the left and saved shots on the right](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/en/main.png)
 
 ## When the conversation moved to the café table
 

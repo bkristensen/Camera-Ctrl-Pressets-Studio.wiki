@@ -2,7 +2,7 @@ Mit Camera Control Studio wechselst du während einer Videokonferenz ganz einfac
 
 **[Im Microsoft Store laden](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Erste Schritte](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Deutsch-Erste-Schritte) · [Häufige Fragen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Deutsch-H%C3%A4ufige-Fragen) · [Sprache wählen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
-![Hauptfenster mit Kamerasteuerung links und gespeicherten Ansichten rechts](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
+![Hauptfenster mit Kamerasteuerung links und gespeicherten Ansichten rechts](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/de/main.png)
 
 ## Als das Gespräch am Cafétisch begann
 

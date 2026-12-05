@@ -2,7 +2,7 @@ Med Camera Control Studio är det enkelt att byta bildutsnitt under ett videomö
 
 **[Hämta från Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Kom igång](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Svenska-Kom-ig%C3%A5ng) · [Vanliga frågor](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Svenska-Vanliga-fr%C3%A5gor) · [Välj språk](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
-![Huvudfönstret med kamerareglage till vänster och sparade bildutsnitt till höger](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
+![Huvudfönstret med kamerareglage till vänster och sparade bildutsnitt till höger](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/sv/main.png)
 
 ## När samtalet flyttade till kafébordet
 

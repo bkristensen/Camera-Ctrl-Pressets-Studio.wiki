@@ -2,7 +2,7 @@ Camera Control Studiolla voit vaihtaa kameran rajausta helposti videokokouksen a
 
 **[Hanki Microsoft Storesta](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Aloita tästä](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Suomi-Aloita-t%C3%A4st%C3%A4) · [Usein kysytyt kysymykset](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Suomi-Usein-kysytyt-kysymykset) · [Valitse kieli](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
-![Pääikkunassa kameran säätimet ovat vasemmalla ja tallennetut rajaukset oikealla](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
+![Pääikkunassa kameran säätimet ovat vasemmalla ja tallennetut rajaukset oikealla](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/fi/main.png)
 
 ## Kun keskustelu siirtyi kahvilapöydän ääreen
 

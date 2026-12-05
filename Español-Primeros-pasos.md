@@ -2,13 +2,14 @@
 
 **[Obtener en Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)**
 
-1. Abre la vista previa de la cámara en Zoom o en tu aplicación de vídeo. Abre Camera Control Studio, haz doble clic en el botón de cámara del centro de la rueda y selecciona la misma cámara.
-2. Usa las flechas interiores para movimientos pequeños y las exteriores para movimientos más amplios. Usa el control deslizante para ajustar el zoom. Comprueba el resultado en tu aplicación de vídeo.
+1. Abre Camera Control Studio. Haz doble clic en el botón central de la rueda y elige tu cámara. Haz clic en el ojo de la parte inferior y elige **Sí** para ver la imagen sin iniciar una reunión.
+2. Orienta la cámara con las flechas y ajusta el zoom con el deslizador. Cierra la vista previa antes de usar la cámara en una reunión o emisión.
 3. Pulsa **+** para guardar el encuadre durante esta sesión. Para conservarlo, guárdalo como una posición permanente en los ajustes.
 4. Pulsa **▶** junto a un encuadre guardado para recuperarlo.
 
 ## Guías detalladas
 
+- [Prueba tu cámara](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/es/HARDWARE-TEST.md)
 - [Configuración](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/es/SETUP.md)
 - [Uso diario](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/es/DAILY-USE.md)
 - [Solución de problemas](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/es/TROUBLESHOOTING.md)

@@ -2,7 +2,7 @@ Con Camera Control Studio puedes cambiar de encuadre fácilmente durante una vid
 
 **[Obtener en Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Primeros pasos](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Espa%C3%B1ol-Primeros-pasos) · [Preguntas frecuentes](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Espa%C3%B1ol-Preguntas-frecuentes) · [Elegir idioma](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
-![Ventana principal con los controles de cámara a la izquierda y los encuadres guardados a la derecha](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
+![Ventana principal con los controles de cámara a la izquierda y los encuadres guardados a la derecha](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/es/main.png)
 
 ## Cuando la conversación pasó a la mesa del café
 

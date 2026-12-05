@@ -2,7 +2,7 @@ Med Camera Control Studio er det enkelt å bytte kamerautsitt under et videomøt
 
 **[Hent fra Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Kom i gang](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Norsk-bokm%C3%A5l-Kom-i-gang) · [Vanlige spørsmål](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Norsk-bokm%C3%A5l-Vanlige-sp%C3%B8rsm%C3%A5l) · [Velg språk](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
-![Hovedvinduet med kamerakontroller til venstre og lagrede utsnitt til høyre](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
+![Hovedvinduet med kamerakontroller til venstre og lagrede utsnitt til høyre](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/nb/main.png)
 
 ## Da samtalen flyttet seg til kafébordet
 

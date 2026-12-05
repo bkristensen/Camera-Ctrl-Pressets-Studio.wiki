@@ -2,7 +2,7 @@ Met Camera Control Studio wissel je eenvoudig van camerabeeld tijdens een videov
 
 **[Downloaden uit de Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Aan de slag](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Nederlands-Aan-de-slag) · [Veelgestelde vragen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Nederlands-Veelgestelde-vragen) · [Kies een taal](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
-![Hoofdvenster met camerabediening links en opgeslagen camerastanden rechts](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
+![Hoofdvenster met camerabediening links en opgeslagen camerastanden rechts](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/en/main.png)
 
 ## Toen het gesprek naar de cafétafel verhuisde
 

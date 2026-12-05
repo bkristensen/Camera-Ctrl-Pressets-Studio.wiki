@@ -2,7 +2,7 @@ O Camera Control Studio facilita a mudança de enquadramento durante uma reuniã
 
 **[Obter na Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Primeiros passos](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Portugu%C3%AAs-Primeiros-passos) · [Perguntas frequentes](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Portugu%C3%AAs-Perguntas-frequentes) · [Escolher idioma](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
-![Janela principal com os controlos da câmara à esquerda e os enquadramentos guardados à direita](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
+![Janela principal com os controlos da câmara à esquerda e os enquadramentos guardados à direita](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/pt/main.png)
 
 ## Quando a conversa passou para a mesa do café
 

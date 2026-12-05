@@ -6,6 +6,8 @@ Camera Control Studio makes it easy to switch camera shots during a video meetin
 
 **[Get it from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [All project guides](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/USER-GUIDES.md)
 
+[Test dit kamera](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/da/HARDWARE-TEST.md) · [Test your hardware](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/en/HARDWARE-TEST.md)
+
 ## Vælg sprog · Choose a language
 
 | Sprog · Language | Kom i gang · Get started | FAQ |
@@ -43,4 +45,4 @@ If that sounds familiar, you’re welcome to try it for free. I’d love to hear
 
 — Brian Kristensen
 
-![Camera Control Studio with the direction wheel, zoom slider and saved shots](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.2/en/main.png)
+![Camera Control Studio with the direction wheel, zoom slider and saved shots](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/en/main.png)
