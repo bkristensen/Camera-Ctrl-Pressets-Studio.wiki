@@ -11,6 +11,6 @@
 
 - [Testa din kamera](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/sv/HARDWARE-TEST.md)
 - [Installation och inställningar](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/sv/SETUP.md)
-- [Daglig användning](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/sv/DAILY-USE.md)
+- [Daglig användning](https://camera-control-studio.briankristensen.dk/index.php?page=daily&lang=sv)
 - [Felsökning](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/sv/TROUBLESHOOTING.md)
 - [Alla guider](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/USER-GUIDES.md)

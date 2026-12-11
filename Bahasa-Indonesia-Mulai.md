@@ -11,6 +11,6 @@
 
 - [Uji kamera](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/id/HARDWARE-TEST.md)
 - [Pengaturan awal](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/id/SETUP.md)
-- [Penggunaan sehari-hari](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/id/DAILY-USE.md)
+- [Penggunaan sehari-hari](https://camera-control-studio.briankristensen.dk/index.php?page=daily&lang=id)
 - [Pemecahan masalah](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/id/TROUBLESHOOTING.md)
 - [Semua panduan](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/USER-GUIDES.md)

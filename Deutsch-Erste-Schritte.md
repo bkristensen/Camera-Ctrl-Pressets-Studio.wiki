@@ -11,6 +11,6 @@
 
 - [Hardware testen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/de/HARDWARE-TEST.md)
 - [Einrichtung](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/de/SETUP.md)
-- [Tägliche Nutzung](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/de/DAILY-USE.md)
+- [Tägliche Nutzung](https://camera-control-studio.briankristensen.dk/index.php?page=daily&lang=de)
 - [Fehlerbehebung](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/de/TROUBLESHOOTING.md)
 - [Alle Anleitungen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/blob/main/Source/docs/USER-GUIDES.md)
