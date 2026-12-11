@@ -1,6 +1,6 @@
 Met Camera Control Studio wissel je eenvoudig van camerabeeld tijdens een videovergadering. Draai en kantel de camera en pas de zoom aan tot de spreker, het podium of de cafétafel in beeld is. Sla de camerastand vooraf op en roep die met één klik op als het gesprek zich verplaatst.
 
-**[Downloaden uit de Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Aan de slag](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Nederlands-Aan-de-slag) · [Veelgestelde vragen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Nederlands-Veelgestelde-vragen) · [Kies een taal](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+[Probeer de Engelstalige demo](https://camera-control-studio.briankristensen.dk/?lang=en) · **[Downloaden uit de Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Aan de slag](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Nederlands-Aan-de-slag) · [Veelgestelde vragen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Nederlands-Veelgestelde-vragen) · [Kies een taal](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
 ![Hoofdvenster met camerabediening links en opgeslagen camerastanden rechts](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/en/main.png)
 

@@ -1,6 +1,6 @@
 Camera Control Studio ułatwia zmianę kadru podczas spotkania wideo. Obróć lub pochyl kamerę i ustaw zoom, żeby pokazać osobę mówiącą, scenę lub stolik w kawiarni. Zapisz kadr wcześniej i przywołaj go jednym kliknięciem, gdy rozmowa przeniesie się w inne miejsce.
 
-**[Pobierz z Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Pierwsze kroki](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Polski-Pierwsze-kroki) · [Najczęstsze pytania](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Polski-Najcz%C4%99stsze-pytania) · [Wybierz język](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+[Wypróbuj demo po angielsku](https://camera-control-studio.briankristensen.dk/?lang=en) · **[Pobierz z Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Pierwsze kroki](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Polski-Pierwsze-kroki) · [Najczęstsze pytania](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Polski-Najcz%C4%99stsze-pytania) · [Wybierz język](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
 ![Główne okno z przyciskami sterowania kamerą po lewej i zapisanymi kadrami po prawej](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/en/main.png)
 

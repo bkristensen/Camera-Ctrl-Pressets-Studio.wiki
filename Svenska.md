@@ -1,6 +1,6 @@
 Med Camera Control Studio är det enkelt att byta bildutsnitt under ett videomöte. Vrid, vinkla och zooma kameran tills talaren, scenen eller kafébordet är i bild. Spara utsnittet i förväg och ta fram det med ett klick när samtalet flyttar sig.
 
-**[Hämta från Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Kom igång](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Svenska-Kom-ig%C3%A5ng) · [Vanliga frågor](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Svenska-Vanliga-fr%C3%A5gor) · [Välj språk](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+[Prova demon](https://camera-control-studio.briankristensen.dk/?lang=sv) · **[Hämta från Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Kom igång](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Svenska-Kom-ig%C3%A5ng) · [Vanliga frågor](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Svenska-Vanliga-fr%C3%A5gor) · [Välj språk](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
 ![Huvudfönstret med kamerareglage till vänster och sparade bildutsnitt till höger](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/sv/main.png)
 

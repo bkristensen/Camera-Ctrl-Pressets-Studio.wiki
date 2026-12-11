@@ -1,6 +1,6 @@
 Camera Control Studio makes it easy to switch camera shots during a video meeting. Pan, tilt, and zoom to frame the speaker, the stage, or the café table. Save the shot ahead of time and recall it with one click when the conversation moves.
 
-**[Get it from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Get started](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/English-Get-started) · [Frequently asked questions](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/English-Frequently-asked-questions) · [Choose a language](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+[Try the demo](https://camera-control-studio.briankristensen.dk/?lang=en) · **[Get it from Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Get started](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/English-Get-started) · [Frequently asked questions](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/English-Frequently-asked-questions) · [Choose a language](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
 ![Main window with camera controls on the left and saved shots on the right](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/en/main.png)
 

@@ -1,6 +1,6 @@
 Camera Control Studio permet de changer facilement de cadrage pendant une réunion vidéo. Orientez et inclinez la caméra, puis réglez le zoom pour cadrer la personne qui parle, la scène ou la table du café. Enregistrez le cadrage à l’avance et retrouvez-le en un clic quand la conversation se déplace.
 
-**[Obtenir dans le Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Premiers pas](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Fran%C3%A7ais-Premiers-pas) · [Questions fréquentes](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Fran%C3%A7ais-Questions-fr%C3%A9quentes) · [Choisir la langue](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+[Essayer la démo](https://camera-control-studio.briankristensen.dk/?lang=fr) · **[Obtenir dans le Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Premiers pas](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Fran%C3%A7ais-Premiers-pas) · [Questions fréquentes](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Fran%C3%A7ais-Questions-fr%C3%A9quentes) · [Choisir la langue](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
 ![Fenêtre principale avec les commandes de la caméra à gauche et les cadrages enregistrés à droite](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/fr/main.png)
 

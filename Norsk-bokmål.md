@@ -1,6 +1,6 @@
 Med Camera Control Studio er det enkelt å bytte kamerautsitt under et videomøte. Drei og vipp kameraet, og juster zoomen til taleren, scenen eller kafébordet er i bildet. Lagre utsnittet på forhånd, og hent det frem med ett klikk når samtalen flytter seg.
 
-**[Hent fra Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Kom i gang](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Norsk-bokm%C3%A5l-Kom-i-gang) · [Vanlige spørsmål](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Norsk-bokm%C3%A5l-Vanlige-sp%C3%B8rsm%C3%A5l) · [Velg språk](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+[Prøv demoen](https://camera-control-studio.briankristensen.dk/?lang=nb) · **[Hent fra Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Kom i gang](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Norsk-bokm%C3%A5l-Kom-i-gang) · [Vanlige spørsmål](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Norsk-bokm%C3%A5l-Vanlige-sp%C3%B8rsm%C3%A5l) · [Velg språk](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
 ![Hovedvinduet med kamerakontroller til venstre og lagrede utsnitt til høyre](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/nb/main.png)
 

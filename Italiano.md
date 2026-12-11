@@ -1,6 +1,6 @@
 Camera Control Studio semplifica il cambio di inquadratura durante una riunione video. Ruota e inclina la telecamera, poi regola lo zoom per inquadrare chi parla, il palco o il tavolo del caffè. Salva l’inquadratura in anticipo e richiamala con un clic quando la conversazione si sposta.
 
-**[Scarica da Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Per iniziare](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Italiano-Per-iniziare) · [Domande frequenti](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Italiano-Domande-frequenti) · [Scegli la lingua](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+[Prova la demo in inglese](https://camera-control-studio.briankristensen.dk/?lang=en) · **[Scarica da Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Per iniziare](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Italiano-Per-iniziare) · [Domande frequenti](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Italiano-Domande-frequenti) · [Scegli la lingua](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
 ![Finestra principale con i comandi della telecamera a sinistra e le inquadrature salvate a destra](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/en/main.png)
 

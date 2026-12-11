@@ -1,6 +1,6 @@
 Mit Camera Control Studio wechselst du während einer Videokonferenz ganz einfach den Bildausschnitt. Schwenke und neige die Kamera und passe den Zoom an, bis die Person am Mikrofon, die Bühne oder der Cafétisch im Bild ist. Speichere den Ausschnitt vorab und rufe ihn mit einem Klick auf, wenn das Gespräch an einen anderen Ort wechselt.
 
-**[Im Microsoft Store laden](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Erste Schritte](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Deutsch-Erste-Schritte) · [Häufige Fragen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Deutsch-H%C3%A4ufige-Fragen) · [Sprache wählen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+[Demo ausprobieren](https://camera-control-studio.briankristensen.dk/?lang=de) · **[Im Microsoft Store laden](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Erste Schritte](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Deutsch-Erste-Schritte) · [Häufige Fragen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Deutsch-H%C3%A4ufige-Fragen) · [Sprache wählen](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
 ![Hauptfenster mit Kamerasteuerung links und gespeicherten Ansichten rechts](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/de/main.png)
 

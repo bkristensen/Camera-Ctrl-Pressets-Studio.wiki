@@ -1,6 +1,6 @@
 Camera Control Studio gør det nemt at skifte kameraudsnit under et videomøde. Drej, vip og zoom kameraet, til du har taleren, scenen eller cafébordet i billedet. Gem udsnittet på forhånd, og hent det frem med ét klik, når samtalen flytter sig.
 
-**[Hent i Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Kom i gang](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Dansk-Kom-i-gang) · [Ofte stillede spørgsmål](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Dansk-Ofte-stillede-sp%C3%B8rgsm%C3%A5l) · [Vælg sprog](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+[Prøv demoen](https://camera-control-studio.briankristensen.dk/?lang=da) · **[Hent i Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)** · [Kom i gang](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Dansk-Kom-i-gang) · [Ofte stillede spørgsmål](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Dansk-Ofte-stillede-sp%C3%B8rgsm%C3%A5l) · [Vælg sprog](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
 
 ![Hovedvinduet med kamerastyring til venstre og gemte udsnit til højre](https://raw.githubusercontent.com/bkristensen/Camera-Ctrl-Pressets-Studio/main/Source/docs/images/screenshots/1.1.5/da/main.png)
 
