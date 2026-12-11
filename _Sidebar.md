@@ -1,10 +1,10 @@
 ## Camera Control Studio
 
 ### Try it on this demo-site:
-[camera-control-studio.briankristensen.dk](https://camera-control-studio.briankristensen.dk)
+- [camera-control-studio.briankristensen.dk](https://camera-control-studio.briankristensen.dk)
 
 ### Download for free on Microsoft Store:
-[apps.microsoft.com/detail/9mt38s8kmwlv](https://apps.microsoft.com/detail/9mt38s8kmwlv)
+- [apps.microsoft.com](https://apps.microsoft.com/detail/9mt38s8kmwlv)
 
 ### Languages:
 - [Dansk](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Dansk)
