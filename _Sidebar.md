@@ -1,6 +1,8 @@
-**Camera Control Studio**
+## Camera Control Studio
 
-[Vælg sprog · Choose a language](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Home)
+**Try it on this demo-site:** [camera-control-studio.briankristensen.dk](https://camera-control-studio.briankristensen.dk)
+
+## Languages
 
 - [Dansk](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Dansk)
 - [English](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/English)
@@ -14,7 +16,5 @@
 - [Nederlands](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Nederlands)
 - [Polski](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Polski)
 - [Português](https://github.com/bkristensen/Camera-Ctrl-Pressets-Studio/wiki/Portugu%C3%AAs)
-
-[Prøv demoen](https://camera-control-studio.briankristensen.dk/?lang=da) · [Try the demo](https://camera-control-studio.briankristensen.dk/?lang=en)
 
 [Microsoft Store](https://apps.microsoft.com/detail/9mt38s8kmwlv)
